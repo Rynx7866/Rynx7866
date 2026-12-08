@@ -1,7 +1,8 @@
 <!-- Profile Header -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B45,100:0891B2&height=220&section=header&text=Azan&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Machine%20Learning%20Engineering%20Student&descAlignY=60&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142B45,100:0891B2&height=220&section=header&text=Azan&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20and%20Machine%20Learning%20Engineering%20Student&descAlignY=60&descSize=18" alt="Azan"/>
+
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+Systems;Exploring+Deep+Learning+%26+Computer+Vision;Turning+Ideas+into+Real-World+Solutions)](https://git.io/typing-svg)
 
